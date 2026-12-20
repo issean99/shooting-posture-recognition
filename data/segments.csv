@@ -1,0 +1,122 @@
+video_id,class,split,start_sec,end_sec,view,crop,use,channel,note
+06VFoyO96xg,kneeling,train,109,170.5,back45,,Y,MHF Enterprises,83~108초는 자세 잡는 중이라 제외
+0UZmeRKzEvc,kneeling,train,19,67,front45,,Y,NSSF (Ryan Cleckner),
+0UZmeRKzEvc,kneeling,train,82,89.5,front45,,N,NSSF (Ryan Cleckner),하반신 잘린 클로즈업
+0ecn11AUP2w,kneeling,train,27,31.5,front,,Y,NSSF (Gunsite),나머지는 서서 설명하는 장면 + 두 사람 동시 등장
+0ecn11AUP2w,kneeling,train,98,105.5,front45,,Y,NSSF (Gunsite),발끝 일부 잘림
+rKpCgugbLn0,kneeling,train,57,67,front,,Y,NSSF (Matt Emmons),올림픽 무릎쏴(뒤꿈치 깔고 앉음) - 앉아쏴와 애매
+rKpCgugbLn0,kneeling,train,79.5,87.5,front,,Y,NSSF (Matt Emmons),올림픽 무릎쏴
+rKpCgugbLn0,kneeling,train,89.5,94.5,front,,Y,NSSF (Matt Emmons),올림픽 무릎쏴
+rKpCgugbLn0,kneeling,train,143,151,side,,N,NSSF (Matt Emmons),측면 클로즈업 - 다리 잘림
+wUZCf_5wbXM,kneeling,train,19,38,front45,,Y,NSSF (Ryan Cleckner),
+wUZCf_5wbXM,kneeling,train,41.5,56.5,front45,,Y,NSSF (Ryan Cleckner),
+wUZCf_5wbXM,kneeling,train,60.5,73,front45,,Y,NSSF (Ryan Cleckner),
+wUZCf_5wbXM,kneeling,train,93,108,front45,,Y,NSSF (Ryan Cleckner),
+wUZCf_5wbXM,kneeling,train,133,149.5,front45,,Y,NSSF (Ryan Cleckner),
+IfcBOSuDaiw,kneeling,train,14.5,20.5,front45,,Y,Tactical Cowboy,
+IfcBOSuDaiw,kneeling,train,32.5,183.5,front45,,Y,Tactical Cowboy,
+IfcBOSuDaiw,kneeling,train,212,218,front45,,Y,Tactical Cowboy,
+U30VbyH5U00,kneeling,train,130.5,165,back45,,Y,OddysSportShooting (NRA),같은 영상의 앉아쏴 구간과 함께 묶여 분할됨
+Bj1q3cTG85Y,kneeling,train,153,292,front45,,N,Sauer Academy,코치가 옆에 쪼그려 앉아 MediaPipe가 사람을 번갈아 잡음
+lWcGczqdOPg,kneeling,train,,,,,N,TEC University,다운로드 실패(403)
+CtHwx7xYlbg,sitting,train,14,34,back45,,Y,Sporting Shooter,인물이 작고 배경에 다른 사람
+GceVgT4j0M4,sitting,train,50,95,front,,Y,JBS Training Group,다리 벌린 앉아쏴(방석 위)
+GceVgT4j0M4,sitting,train,96,134,front,,Y,JBS Training Group,다리 꼰 앉아쏴
+GceVgT4j0M4,sitting,train,136,145.5,front,,Y,JBS Training Group,무릎 세운 앉아쏴 - 무릎쏴와 애매
+GceVgT4j0M4,sitting,train,163,288,front,,Y,JBS Training Group,
+GceVgT4j0M4,sitting,train,290,328,front,,Y,JBS Training Group,
+Nx0oYqWJV4s,sitting,train,54,98,front,,Y,Outdoor Life,14~40초는 총을 무릎에 둔 설명 구간이라 제외
+qt1RUij4GIE,sitting,train,102.5,109,front45,,Y,Documentary Recordings (USMC),관중 머리에 발 일부 가림
+qt1RUij4GIE,sitting,train,119.5,126.5,front45,,Y,Documentary Recordings (USMC),
+qt1RUij4GIE,sitting,train,174,191.5,front45,,Y,Documentary Recordings (USMC),
+qt1RUij4GIE,sitting,train,215.5,222.5,front,,Y,Documentary Recordings (USMC),
+qt1RUij4GIE,sitting,train,444.5,453.5,front45,,Y,Documentary Recordings (USMC),
+qt1RUij4GIE,sitting,train,621.5,641.5,front,,Y,Documentary Recordings (USMC),다리 꼰 앉아쏴
+qt1RUij4GIE,sitting,train,689.5,696,front,,Y,Documentary Recordings (USMC),
+qt1RUij4GIE,sitting,train,721,728,front,,Y,Documentary Recordings (USMC),
+qt1RUij4GIE,sitting,train,782,795.5,front,,Y,Documentary Recordings (USMC),
+qt1RUij4GIE,sitting,train,801,835,front45,,Y,Documentary Recordings (USMC),다리 벌린 앉아쏴
+284VNVojWus,sitting,train,21,25,front45,,Y,Tactical U,세로 숏츠
+284VNVojWus,sitting,train,33,41,front45,,Y,Tactical U,세로 숏츠
+U30VbyH5U00,sitting,train,50,100,back45,,Y,OddysSportShooting (NRA),
+U30VbyH5U00,sitting,train,175,260,back,,N,OddysSportShooting (NRA),여러 명이 동시에 앉아 있음
+qEkNf0Qo37g,sitting,train,65,94,front45,,N,ApacheGreenBeret1,두 사람 + 검출률 낮음
+FOXti-XWN-M,prone,train,7,30,side,,Y,TaurusUSA,
+FOXti-XWN-M,prone,train,40,121,front45,,Y,TaurusUSA,
+FOXti-XWN-M,prone,train,149,159.5,front,,Y,TaurusUSA,
+gJtoCEh_VnI,prone,train,50,77,back45,,Y,OddysSportShooting (NRA),109~130초는 여러 명이 엎드려 있어 제외
+Far2FZeNyLY,prone,train,65.5,94,top,,Y,Tier 1 Trapper,위에서 내려다본 각도 / 나머지는 얼굴 클로즈업
+g-yNdK22JZQ,prone,train,32.5,37,side,,Y,Best of the West Arms,세로 영상
+g-yNdK22JZQ,prone,train,39,47.5,front,,Y,Best of the West Arms,세로 영상 / 48초부터 클로즈업 컷
+g-yNdK22JZQ,prone,train,60,100,front,,Y,Best of the West Arms,세로 영상 / 인물 작음
+S5hE992vi-w,prone,train,2.5,9,side,,Y,Defense Strategies Group,어두움 / 배경에 다른 사람
+S5hE992vi-w,prone,train,16,20.5,side,,Y,Defense Strategies Group,
+kQUd3idh8JE,prone,train,143,182,front45,0;0.5;1;1,Y,J&M Spec,옆에 서 있는 코치를 MediaPipe가 잡음 → 화면 아래쪽 절반만 잘라서 사용
+kQUd3idh8JE,prone,train,524,613,front45,0;0.5;1;1,Y,J&M Spec,코치와 겹침 → 아래쪽 절반 크롭
+Av7dexTSZt4,prone,train,75,100,side,,N,NSSF (Ryan Cleckner),상반신 클로즈업 - 다리 안 보임
+JuffGcGsLqs,prone,train,114,172,side,,N,Documentary Recordings (USMC),관중에 가려짐 / 클로즈업
+9PzTY8vcp24,prone,train,25,128,front45,,N,Big Daddy Unlimited,뒤에 무릎 꿇은 코치를 MediaPipe가 잡음
+Liar_0aKzSs,prone,train,,,,,N,SIG SAUER Academy,다운로드 실패(403)
+9SEXef5nCl0,kneeling,test,24.5,28,side,,Y,육군훈련소(K.A.T.C.),한국군 / 뒤에 다른 훈련병 / 28.3초에 장면 전환
+9SEXef5nCl0,prone,test,45,52,side,,Y,육군훈련소(K.A.T.C.),한국군 / 두 명이 엎드려 있음
+9SEXef5nCl0,squat,test,30,42,side,,N,육군훈련소(K.A.T.C.),쪼그려쏴 - 3클래스 밖(분포 밖 입력 확인용)
+H-cB4Fl7NUk,kneeling,test,12,15.5,front,,Y,KFN (강군365),한국군 / 세로 숏츠 / 뒤에 서 있는 훈련병
+H-cB4Fl7NUk,prone,test,28.5,32.5,front,,Y,KFN (강군365),한국군 / 세로 숏츠
+0jizE1tQfuw,prone,test,29.5,32.5,side,,Y,K-CORPS (미해병),
+HtYzv1jr0xw,kneeling,test,348,418,front45,0.36;0.3;0.9;1,Y,Texas Parks and Wildlife,옆에 선 강사 제외용 크롭
+HtYzv1jr0xw,sitting,test,419.5,427.5,side,,Y,Texas Parks and Wildlife,사냥복 인물(혼자)
+HtYzv1jr0xw,sitting,test,431,440,front45,0.47;0.3;1;1,Y,Texas Parks and Wildlife,강사 제외용 크롭
+HtYzv1jr0xw,prone,test,548,562,front45,0.36;0.5;0.85;1,Y,Texas Parks and Wildlife,강사 다리와 일부 겹침
+gMW4cf7VMlY,sitting,test,84,98,front,0.45;0.2;1;1,Y,Crimson Trace (Gunsite),옆에 선 강사 제외용 크롭 / 중간에 클로즈업 컷
+1Lu-QjyAxjA,,test,,,,,N,멋지군 (신나군),예능 화면 - 인물 다수·클로즈업
+_H7CY2WxubY,,test,,,,,N,육군훈련소(K.A.T.C.),클로즈업과 인터뷰 위주
+m9SQukCjOdQ,,test,,,,,N,KFN,셀카 시점 - 전신 안 보임
+rFFQIGPECEc,,test,,,,,N,빠따형,야구 포수의 '앉아쏴' 송구 영상 - 사격과 무관
+PwPq49rwxOQ,,test,,,,,N,라꼰즈,드라마 대화 장면 - 사격과 무관
+ycKDcFYWlRI,,test,,,,,N,Catalyst Actual,다운로드 실패(403)
+cT1C80ThoEo,,spare,,,,,N,MCoE Fort Benning,두 사람 동시 / 클로즈업 위주
+matut4eb1eE,kneeling,test,200,219,front45,,Y,Real World Reloading,여성 사수 / 같은 사람이 3자세 모두 등장
+matut4eb1eE,kneeling,test,220,239,front45,,Y,Real World Reloading,남성 사수
+matut4eb1eE,kneeling,test,240,248,back45,,Y,Real World Reloading,남성 사수 뒤쪽 대각선
+matut4eb1eE,kneeling,test,249,265,front45,,Y,Real World Reloading,남성 사수
+matut4eb1eE,kneeling,test,266,276,back45,,Y,Real World Reloading,남성 사수 뒤쪽 대각선
+matut4eb1eE,sitting,test,287,301,back45,,Y,Real World Reloading,남성 사수 뒤쪽 대각선
+matut4eb1eE,sitting,test,302,345,front45,,Y,Real World Reloading,여성 사수 다리 꼰 앉아쏴
+matut4eb1eE,prone,test,418,545,side,,Y,Real World Reloading,여성 사수 / 408~416초는 자세 잡는 중이라 제외
+matut4eb1eE,prone,test,686,698,side,,Y,Real World Reloading,
+matut4eb1eE,prone,test,699,706,side,,Y,Real World Reloading,
+matut4eb1eE,prone,test,734,748,side,,Y,Real World Reloading,712~733초는 클로즈업 컷
+matut4eb1eE,prone,test,754,773,side,,Y,Real World Reloading,화면에 INSTANT REPLAY 글자
+matut4eb1eE,prone,test,810,825,side,,Y,Real World Reloading,남성 사수 / 826초부터 다음 장면과 겹침
+z7BqqNIGjEA,prone,test,11,43,back45,,Y,NorthAmericanHunting,발 일부가 화면 밖
+EIDH76QwrFU,prone,test,23,45,back45,,Y,AmbGun (Appleseed Prep),카메라가 돌면서 촬영 / 20초 전은 클로즈업
+LUsq3OfkBu0,prone,test,232,243.5,side,,Y,Gun Talk Media,나머지는 스튜디오 설명·클로즈업
+sX6KJ6KaYXQ,sitting,test,50,110,front,,Y,Jonathan Ocab,High Power 앉아쏴 / 정면 고정 카메라
+sX6KJ6KaYXQ,sitting,test,140,190,front,,Y,Jonathan Ocab,
+sX6KJ6KaYXQ,sitting,test,215,250,front,,Y,Jonathan Ocab,
+uv1S6Ddajp8,,test,,,,,N,Marty Tate,강의실 - 사람이 많고 인물이 작음
+SPVVeKY_puY,,test,,,,,N,Patrick McDonough,코치와 사수가 함께 앉아 있음
+_UkWmqfNfbE,,test,,,,,N,U.S. Army Marksmanship Unit,관중이 많고 검출률 28%
+a_syoUbxQTE,,test,,,,,N,Jonathan Ocab,상반신 클로즈업
+83QYJIMjyZw,,test,,,,,N,AmbGun (Appleseed Prep),상반신 클로즈업
+KZ6GQ8siTRI,,test,,,,,N,스탐 (MBC 올림픽 중계),클로즈업·화면 분할·여러 선수
+Isp2nGjeW3E,,test,,,,,N,유용원TV,인터뷰 위주
+tB3PBaNXfAM,,test,,,,,N,Olympic Games,하이라이트 클로즈업
+TJ_V9DdjAj8,,test,,,,,N,Sellier & Bellot,검출률 37%
+0jizE1tQfuw,kneeling,test,6,10,back,,Y,K-CORPS (미해병),뒷모습 / 여러 명
+matut4eb1eE,prone,test,583,684,back,,Y,Real World Reloading,여성 사수 뒷모습
+N8YudIn-3Ko,prone,train,250,306,back45,,N,Weapons Education (Sig Sauer Academy),권총이라 제외 (소총 자세만 사용) / 권총 엎드려쏴 / 몸 자세는 소총과 같음 / 뒤쪽 대각선
+N8YudIn-3Ko,prone,train,432,503,back,,N,Weapons Education (Sig Sauer Academy),권총이라 제외 (소총 자세만 사용) / 권총 엎드려쏴 / 정뒤에 가까움
+N8YudIn-3Ko,prone,train,545,605,back,0.5;0.25;1;1,N,Weapons Education (Sig Sauer Academy),권총이라 제외 (소총 자세만 사용) / 권총 엎드려쏴 / 두 명 중 오른쪽 사람만 크롭
+3sAOniU5VJ4,prone,train,10,68,back45,0;0.42;0.8;1,Y,Steven Newcomer,소총 엎드려쏴(경기) / 앞쪽 사수만 크롭 / 위에서 내려다봄
+HAF3GOzAFho,prone,train,41,47,back,0.3;0.55;0.8;1,N,William Massie,인물이 작아 관절 검출 실패(0~9%) / 소총 엎드려쏴(경기) / 가운데 사수만 크롭 / 손으로 들고 찍어 화면이 움직임 / 360p
+HAF3GOzAFho,prone,train,75,82,back,0.3;0.55;0.8;1,N,William Massie,인물이 작아 관절 검출 실패(0~9%) / 소총 엎드려쏴(경기) / 가운데 사수만 크롭
+HAF3GOzAFho,prone,train,108,129,back,0.3;0.55;0.8;1,N,William Massie,인물이 작아 관절 검출 실패(0~9%) / 소총 엎드려쏴(경기) / 가운데 사수만 크롭 / 129.6초에 장면 전환
+own01,kneeling,test,9.5,19,front45,,Y,직접 촬영,가로 영상 / 우산을 총 대신 사용 / 한 번에 무릎쏴→앉아쏴→엎드려쏴 / 원본: KakaoTalk_20261212_233815398.mp4
+own01,sitting,test,21.5,29.5,front45,,Y,직접 촬영,가로 영상 / 20~21초는 자세 바꾸는 중이라 제외
+own01,prone,test,32,42.5,side,,Y,직접 촬영,가로 영상 / 30~31초는 엎드리는 중이라 제외
+own01,squat,test,44,49,front45,,N,직접 촬영,쪼그려쏴 - 3클래스 밖(분포 밖 입력 확인용)
+own02,kneeling,test,7,15.5,front45,,Y,직접 촬영,세로 영상 / 우산을 총 대신 사용 / 0~5초는 서서쏴라 제외 / 원본: KakaoTalk_20261212_233641489.mp4
+own02,sitting,test,18,26.5,front45,,Y,직접 촬영,세로 영상 / 16~17초는 자세 바꾸는 중이라 제외
+own02,prone,test,28,36,side,,Y,직접 촬영,세로 영상
+own02,squat,test,38,43,front45,,N,직접 촬영,쪼그려쏴 - 3클래스 밖(분포 밖 입력 확인용)

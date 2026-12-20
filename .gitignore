@@ -1,0 +1,18 @@
+# 영상은 레포에 올리지 않음 (키포인트만 업로드)
+data/raw_videos
+*.mp4
+*.mov
+*.avi
+
+# 스크립트로 다시 만들어지는 중간 산출물
+data/processed/
+data/dataset/
+data/output/
+
+# 환경·캐시
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.env

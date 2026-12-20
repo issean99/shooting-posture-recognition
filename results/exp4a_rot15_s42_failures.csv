@@ -1,0 +1,10 @@
+﻿segment,true,pred,n_wrong,n_total,conf_wrong,torso,thigh,knee
+matut4eb1eE_583-684s_p0_target.npy,prone,{'kneeling': 153},153,160,0.994,43,157,145
+EIDH76QwrFU_23-45s_p0_target.npy,prone,"{'kneeling': 15, 'sitting': 8}",23,43,0.966,52,117,145
+sX6KJ6KaYXQ_50-110s_p0_target.npy,sitting,"{'prone': 16, 'kneeling': 3}",19,118,0.864,32,129,54
+9SEXef5nCl0_45-52s_p1_target.npy,prone,"{'sitting': 2, 'kneeling': 2}",4,4,0.832,80,115,160
+sX6KJ6KaYXQ_215-250s_p0_target.npy,sitting,{'prone': 4},4,68,0.829,36,135,55
+0jizE1tQfuw_29.5-32.5s_p2_target.npy,prone,{'sitting': 2},2,2,1.0,91,83,103
+own01_9.5-19s_p0_target.npy,kneeling,{'sitting': 2},2,18,0.723,30,103,40
+0jizE1tQfuw_6-10s_p1_target.npy,kneeling,{'sitting': 1},1,3,0.984,66,110,118
+HtYzv1jr0xw_348-418s_p0_target.npy,kneeling,{'sitting': 1},1,81,0.529,16,129,96

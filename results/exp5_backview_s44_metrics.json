@@ -1,0 +1,112 @@
+{
+  "val": {
+    "accuracy": 0.9879,
+    "balanced_accuracy": 0.9917,
+    "per_video_mean_accuracy": 0.9917,
+    "report": {
+      "kneeling": {
+        "precision": 0.9615384615384616,
+        "recall": 1.0,
+        "f1-score": 0.9803921568627451,
+        "support": 150.0
+      },
+      "prone": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 103.0
+      },
+      "sitting": {
+        "precision": 1.0,
+        "recall": 0.975103734439834,
+        "f1-score": 0.9873949579831933,
+        "support": 241.0
+      },
+      "accuracy": 0.9878542510121457,
+      "macro avg": {
+        "precision": 0.9871794871794872,
+        "recall": 0.991701244813278,
+        "f1-score": 0.9892623716153128,
+        "support": 494.0
+      },
+      "weighted avg": {
+        "precision": 0.9883213952039863,
+        "recall": 0.9878542510121457,
+        "f1-score": 0.9878967781444562,
+        "support": 494.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        150,
+        0,
+        0
+      ],
+      [
+        0,
+        103,
+        0
+      ],
+      [
+        6,
+        0,
+        235
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.8647,
+    "balanced_accuracy": 0.9018,
+    "per_video_mean_accuracy": 0.8857,
+    "report": {
+      "kneeling": {
+        "precision": 0.6162280701754386,
+        "recall": 0.9859649122807017,
+        "f1-score": 0.7584345479082322,
+        "support": 285.0
+      },
+      "prone": {
+        "precision": 1.0,
+        "recall": 0.7194570135746606,
+        "f1-score": 0.8368421052631579,
+        "support": 663.0
+      },
+      "sitting": {
+        "precision": 0.9681528662420382,
+        "recall": 1.0,
+        "f1-score": 0.9838187702265372,
+        "support": 456.0
+      },
+      "accuracy": 0.8646723646723646,
+      "macro avg": {
+        "precision": 0.861460312139159,
+        "recall": 0.9018073086184542,
+        "f1-score": 0.8596984744659757,
+        "support": 1404.0
+      },
+      "weighted avg": {
+        "precision": 0.9117540648193514,
+        "recall": 0.8646723646723646,
+        "f1-score": 0.8686620521129778,
+        "support": 1404.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        281,
+        0,
+        4
+      ],
+      [
+        175,
+        477,
+        11
+      ],
+      [
+        0,
+        0,
+        456
+      ]
+    ]
+  }
+}

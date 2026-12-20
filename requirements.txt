@@ -1,0 +1,11 @@
+# Python 3.11
+torch==2.14.0
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.9.4
+viser==1.1.1
+pytubefix==11.2.1
+tqdm==4.67.1

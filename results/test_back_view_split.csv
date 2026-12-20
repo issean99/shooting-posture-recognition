@@ -1,0 +1,7 @@
+exp,test_bal_acc_all,test_bal_acc_without_back,back_prone_correct,back_prone_total,own_bal_acc,own_correct,own_total,own_kneel_correct,own_kneel_total
+exp4a_rot15_s42,0.887,0.9604,7,160,0.9804,98,100,32,34
+exp4a_rot15_s43,0.8834,0.9566,9,160,0.9902,99,100,33,34
+exp4a_rot15_s44,0.8909,0.9679,0,160,0.9902,99,100,33,34
+exp5_backview_s42,0.8652,0.9411,3,160,1.0,100,100,34,34
+exp5_backview_s43,0.8923,0.9617,22,160,1.0,100,100,34,34
+exp5_backview_s44,0.9018,0.9792,0,160,0.9902,99,100,33,34

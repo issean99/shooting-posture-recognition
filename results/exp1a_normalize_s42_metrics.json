@@ -1,0 +1,57 @@
+{
+  "val": {
+    "accuracy": 0.9393,
+    "balanced_accuracy": 0.9585,
+    "per_video_mean_accuracy": 0.9585,
+    "report": {
+      "kneeling": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 150.0
+      },
+      "prone": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 103.0
+      },
+      "sitting": {
+        "precision": 1.0,
+        "recall": 0.8755186721991701,
+        "f1-score": 0.9336283185840708,
+        "support": 241.0
+      },
+      "accuracy": 0.9392712550607287,
+      "macro avg": {
+        "precision": 0.9444444444444445,
+        "recall": 0.9585062240663901,
+        "f1-score": 0.94757307589166,
+        "support": 494.0
+      },
+      "weighted avg": {
+        "precision": 0.9493927125506073,
+        "recall": 0.9392712550607287,
+        "f1-score": 0.9400163181020191,
+        "support": 494.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        150,
+        0,
+        0
+      ],
+      [
+        0,
+        103,
+        0
+      ],
+      [
+        30,
+        0,
+        211
+      ]
+    ]
+  }
+}

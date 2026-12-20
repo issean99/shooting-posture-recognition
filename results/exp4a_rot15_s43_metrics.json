@@ -1,0 +1,112 @@
+{
+  "val": {
+    "accuracy": 0.9818,
+    "balanced_accuracy": 0.9876,
+    "per_video_mean_accuracy": 0.9876,
+    "report": {
+      "kneeling": {
+        "precision": 0.9433962264150944,
+        "recall": 1.0,
+        "f1-score": 0.970873786407767,
+        "support": 150.0
+      },
+      "prone": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 103.0
+      },
+      "sitting": {
+        "precision": 1.0,
+        "recall": 0.9626556016597511,
+        "f1-score": 0.9809725158562368,
+        "support": 241.0
+      },
+      "accuracy": 0.9817813765182186,
+      "macro avg": {
+        "precision": 0.9811320754716982,
+        "recall": 0.9875518672199171,
+        "f1-score": 0.9839487674213346,
+        "support": 494.0
+      },
+      "weighted avg": {
+        "precision": 0.9828126193568101,
+        "recall": 0.9817813765182186,
+        "f1-score": 0.9818733689929516,
+        "support": 494.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        150,
+        0,
+        0
+      ],
+      [
+        0,
+        103,
+        0
+      ],
+      [
+        9,
+        0,
+        232
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.8483,
+    "balanced_accuracy": 0.8834,
+    "per_video_mean_accuracy": 0.8739,
+    "report": {
+      "kneeling": {
+        "precision": 0.5895833333333333,
+        "recall": 0.9929824561403509,
+        "f1-score": 0.7398692810457517,
+        "support": 285.0
+      },
+      "prone": {
+        "precision": 0.9878542510121457,
+        "recall": 0.7360482654600302,
+        "f1-score": 0.8435609334485739,
+        "support": 663.0
+      },
+      "sitting": {
+        "precision": 0.9767441860465116,
+        "recall": 0.9210526315789473,
+        "f1-score": 0.9480812641083521,
+        "support": 456.0
+      },
+      "accuracy": 0.8482905982905983,
+      "macro avg": {
+        "precision": 0.851393923463997,
+        "recall": 0.8833611177264428,
+        "f1-score": 0.8438371595342259,
+        "support": 1404.0
+      },
+      "weighted avg": {
+        "precision": 0.9034002615799587,
+        "recall": 0.8482905982905983,
+        "f1-score": 0.8564591883246812,
+        "support": 1404.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        283,
+        0,
+        2
+      ],
+      [
+        167,
+        488,
+        8
+      ],
+      [
+        30,
+        6,
+        420
+      ]
+    ]
+  }
+}
